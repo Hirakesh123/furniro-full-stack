@@ -1,0 +1,213 @@
+# ============================================
+# DEPENDENCIES
+# ============================================
+node_modules/
+/client/node_modules/
+/server/node_modules/
+package-lock.json
+/client/package-lock.json
+/server/package-lock.json
+yarn.lock
+/client/yarn.lock
+/server/yarn.lock
+pnpm-lock.yaml
+/client/pnpm-lock.yaml
+/server/pnpm-lock.yaml
+
+# ============================================
+# ENVIRONMENT VARIABLES
+# ============================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+/client/.env
+/client/.env.local
+/server/.env
+/server/.env.local
+
+# ============================================
+# BUILD OUTPUTS
+# ============================================
+dist/
+/client/dist/
+/server/dist/
+build/
+/client/build/
+/server/build/
+out/
+/client/out/
+
+# ============================================
+# LOGS
+# ============================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+/server/logs/
+/client/logs/
+
+# ============================================
+# DEBUG AND COVERAGE
+# ============================================
+.nyc_output/
+coverage/
+/server/coverage/
+/client/coverage/
+*.lcov
+
+# ============================================
+# OS FILES
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============================================
+# IDE AND EDITOR FILES
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.~lock.*
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ============================================
+# TEMPORARY FILES
+# ============================================
+tmp/
+temp/
+*.tmp
+*.temp
+*.cache
+.cache/
+/server/tmp/
+/client/tmp/
+/server/uploads/temp/
+
+# ============================================
+# DATABASE FILES
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+*.mongodb
+dump/
+mongodump/
+data/
+
+# ============================================
+# UPLOADS AND MEDIA
+# ============================================
+uploads/
+/server/uploads/
+/client/public/uploads/
+/media/
+/images/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.svg
+# Uncomment if you want to keep uploads folder structure but ignore files
+# /server/uploads/*.jpg
+# /server/uploads/*.png
+# /server/uploads/*.jpeg
+
+# ============================================
+# PACKAGE MANAGER CACHE
+# ============================================
+.npm/
+.yarn/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+.pnpm-store/
+
+# ============================================
+# TESTING
+# ============================================
+/test-results/
+/junit.xml
+playwright-report/
+/test-results/
+/coverage/
+
+# ============================================
+# MISC
+# ============================================
+*.pem
+*.key
+*.crt
+*.cert
+secrets/
+/server/secrets/
+/client/secrets/
+.vercel
+.netlify
+.parcel-cache
+/.cache
+
+# ============================================
+# DOCKER
+# ============================================
+docker-compose.override.yml
+Dockerfile.prod
+*.dockerignore
+
+# ============================================
+# GITHUB
+# ============================================
+.github/
+!.github/workflows
+
+# ============================================
+# PROJECT SPECIFIC
+# ============================================
+# Server specific
+/server/node_modules/
+/server/.env
+/server/.env.local
+/server/dist/
+/server/build/
+/server/logs/
+/server/uploads/
+/server/coverage/
+
+# Client specific
+/client/node_modules/
+/client/.env
+/client/.env.local
+/client/dist/
+/client/build/
+/client/coverage/
+/client/.cache/
+/client/.vercel/
+/client/.netlify/
+
+# Root level
+*.bak
+*.old
+*.orig
+*.rej
+*.patch
